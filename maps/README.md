@@ -6,9 +6,9 @@ Map-level archive directory for the 1K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 45 |
-| Archived PBs | 61 |
-| Latest Update | 2026-10-15 |
+| Maps | 46 |
+| Archived PBs | 62 |
+| Latest Update | 2026-12-26 |
 
 ## Structure
 

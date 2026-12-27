@@ -1,7 +1,7 @@
 {
   "category": 10,
   "categoryName": "1K Run",
-  "updatedAt": "2026-10-16T00:00:00.697Z",
+  "updatedAt": "2026-12-27T00:00:00.529Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -104,6 +104,12 @@
       "best": 3151,
       "at": "2025-11-17T23:56:27Z",
       "manifest": "maps/speedrun_katozlandia/manifest.json"
+    },
+    "deathrun_electromusic": {
+      "n": 1,
+      "best": 6577,
+      "at": "2026-12-26T21:25:32.000Z",
+      "manifest": "maps/deathrun_electromusic/manifest.json"
     },
     "speedrun_nuke": {
       "n": 1,
