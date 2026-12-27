@@ -1,7 +1,7 @@
 {
   "category": 10,
   "categoryName": "1K Run",
-  "updatedAt": "2026-12-27T00:00:00.529Z",
+  "updatedAt": "2026-12-27T18:00:00.362Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -224,6 +224,12 @@
       "best": 22955,
       "at": "2026-06-04T20:19:19Z",
       "manifest": "maps/speedrun_zedorich/manifest.json"
+    },
+    "deathrun_fusion_ancient": {
+      "n": 2,
+      "best": 8781,
+      "at": "2026-12-27T12:45:13.000Z",
+      "manifest": "maps/deathrun_fusion_ancient/manifest.json"
     },
     "speedrun_chemical_maxfps": {
       "n": 1,

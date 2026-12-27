@@ -1,0 +1,64 @@
+{
+  "map": "deathrun_fusion_ancient",
+  "updatedAt": "2026-12-27T18:00:00.362Z",
+  "runs": [
+    {
+      "uid": "PZLIQJPM2",
+      "rid": 102312,
+      "hash": "2e9ccce9b3887665b010ead1753707a9f49f70e2a1b8af28c539d3d18cec2185",
+      "t": 8781,
+      "sid": "STEAM_0:1:87291981",
+      "at": "2026-12-27T12:32:37.000Z",
+      "zip": "00008781_STEAM_0_1_87291981_20261227-123237.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_fusion_ancient-20261227-#PZLIQJPM2.dem",
+          "off": 77,
+          "size": 96723
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_fusion_ancient-20261227-#PZLIQJPM2.analysis.json",
+          "off": 96887,
+          "size": 15940
+        },
+        {
+          "type": "replay",
+          "name": "102312.replay.xz",
+          "off": 112873,
+          "size": 27064
+        }
+      ]
+    },
+    {
+      "uid": "F8O5DXO6M",
+      "rid": 102334,
+      "hash": "83af343006a6e2b1c0739a87d406a6834e06eb3c322f6de18418ed60b614677d",
+      "t": 8792,
+      "sid": "STEAM_0:1:155808091",
+      "at": "2026-12-27T12:45:13.000Z",
+      "zip": "00008792_STEAM_0_1_155808091_20261227-124513.zip",
+      "files": [
+        {
+          "type": "dem",
+          "name": "deathrun_fusion_ancient-20261227-#F8O5DXO6M.dem",
+          "off": 77,
+          "size": 109893
+        },
+        {
+          "type": "analysis",
+          "name": "deathrun_fusion_ancient-20261227-#F8O5DXO6M.analysis.json",
+          "off": 110057,
+          "size": 15823
+        },
+        {
+          "type": "replay",
+          "name": "102334.replay.xz",
+          "off": 125926,
+          "size": 26648
+        }
+      ]
+    }
+  ]
+}
