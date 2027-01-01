@@ -6,9 +6,9 @@ Personal best demo archive for the 1K Run category.
 
 | Metric | Value |
 | :-- | --: |
-| Maps | 47 |
-| Archived PBs | 64 |
-| Latest Update | 2026-12-27 |
+| Maps | 48 |
+| Archived PBs | 65 |
+| Latest Update | 2027-01-01 |
 
 ## Structure
 

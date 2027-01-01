@@ -1,7 +1,7 @@
 {
   "category": 10,
   "categoryName": "1K Run",
-  "updatedAt": "2026-12-27T18:00:00.362Z",
+  "updatedAt": "2027-01-01T18:00:00.579Z",
   "maps": {
     "speedrun_calisto2k": {
       "n": 1,
@@ -140,6 +140,12 @@
       "best": 13151,
       "at": "2026-06-04T16:40:02Z",
       "manifest": "maps/speedrun_tr/manifest.json"
+    },
+    "speedrun_r3x": {
+      "n": 1,
+      "best": 15482,
+      "at": "2027-01-01T15:26:41.000Z",
+      "manifest": "maps/speedrun_r3x/manifest.json"
     },
     "speedrun_runners": {
       "n": 1,
